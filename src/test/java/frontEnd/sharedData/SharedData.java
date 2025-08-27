@@ -1,6 +1,7 @@
-package sharedData;
+package frontEnd.sharedData;
 
-import logger.LoggerUtility;
+
+import loggerUtility.LoggerUtility;
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;

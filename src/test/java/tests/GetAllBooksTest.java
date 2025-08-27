@@ -11,10 +11,10 @@ public class GetAllBooksTest {
     @Test
     public void testMethod(){
 
-        RequestSpecification request = RestAssured.given();
-        request.baseUri("https://demoqa.com");
+        RequestSpecification requestSpecification = RestAssured.given();
+        requestSpecification.baseUri("https://demoqa.com");
 
-        Response response = request.get("/BookStore/v1/Books");
+        Response response = requestSpecification.get("/BookStore/v1/Books");
         System.out.println(response.getStatusLine());
         response.getBody().prettyPrint();
 
